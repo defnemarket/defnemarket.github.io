@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Defne Market ikon">
+  <rect width="512" height="512" rx="112" fill="#0e2a47"/>
+  <defs><clipPath id="v4L"><path d="M0 0H256V76C300 160 214 236 258 318C290 378 250 420 256 470V512H0Z"/></clipPath></defs>
+  <path d="M256 76C256 76 124 228 124 320A132 132 0 0 0 388 320C388 282 398 248 406 206C386 230 368 238 350 240C334 180 292 128 256 76Z" fill="#f59e2b"/>
+  <path d="M256 76C256 76 124 228 124 320A132 132 0 0 0 388 320C388 282 398 248 406 206C386 230 368 238 350 240C334 180 292 128 256 76Z" fill="#5fe0d8" clip-path="url(#v4L)"/>
+  <path d="M322 136C300 204 254 250 254 344A76 76 0 0 0 406 344C406 298 400 262 390 220C380 246 366 258 352 264C358 220 348 176 322 136Z" fill="#ffc66e" transform="translate(328 406) scale(0.42) translate(-330 -420)"/>
+  <path d="M256 76C300 160 214 236 258 318C290 378 250 420 256 470" stroke="#0e2a47" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M168 326A64 64 0 0 0 206 384" stroke="#ffffff" stroke-width="14" stroke-linecap="round" fill="none" opacity="0.9"/>
+</svg>

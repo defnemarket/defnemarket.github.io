@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Alan adı netleşince: Sitemap: https://ALANADI/sitemap.xml
