@@ -17,4 +17,12 @@
 - Sabit telefon: (0242) 228 54 66
 - Teslimat bölgesi: Uluç, Hurma, Liman, Gürsu, Altınkum, Arapsuyu, Uncalı, Pınarbaşı, Siteler, Öğretmenevleri, Toros, Mollayusuf. Akkuyu, Kuşkavağı, Duraliler, Çakırlar yakın kesimleri konum teyidiyle. Sarısu hariç.
 - Facebook: https://www.facebook.com/profile.php?id=61596940053592
+- Web: https://defnemarket.github.io
+
+## Sayfalar
+- [Damacana su](https://defnemarket.github.io/damacana-su/)
+- [Tüp gaz](https://defnemarket.github.io/tup-gaz/)
+- [Market paket](https://defnemarket.github.io/market-paket/)
+- [Teslimat bölgesi](https://defnemarket.github.io/teslimat-bolgesi/)
+- [İşyerleri](https://defnemarket.github.io/isyerleri/)
 - Not: Antalya'da benzer adla çalışan başka işletmelerle (ör. Kepez'deki "Defne Su & Tüp Bayii") bağlantısı yoktur.
