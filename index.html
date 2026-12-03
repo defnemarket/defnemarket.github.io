@@ -142,22 +142,40 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Product",
-          "name": "Damacana su 19 L",
-          "brand": [
-            {
-              "@type": "Brand",
-              "name": "Bozdağ Nil Madran"
-            },
-            {
-              "@type": "Brand",
-              "name": "Damla"
-            },
-            {
-              "@type": "Brand",
-              "name": "Ceysu"
-            }
-          ]
-        }
+          "name": "Nil Madran damacana su 19 l",
+          "brand": {
+            "@type": "Brand",
+            "name": "Bozdağ Nil Madran"
+          }
+        },
+        "price": "180",
+        "priceCurrency": "TRY"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "name": "Damla damacana su 19 l",
+          "brand": {
+            "@type": "Brand",
+            "name": "Damla"
+          }
+        },
+        "price": "200",
+        "priceCurrency": "TRY"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "name": "Ceysu damacana su 19 l",
+          "brand": {
+            "@type": "Brand",
+            "name": "Ceysu"
+          }
+        },
+        "price": "160",
+        "priceCurrency": "TRY"
       },
       {
         "@type": "Offer",
@@ -168,7 +186,9 @@
             "@type": "Brand",
             "name": "İpragaz"
           }
-        }
+        },
+        "price": "1900",
+        "priceCurrency": "TRY"
       },
       {
         "@type": "Offer",
@@ -265,6 +285,26 @@ section[id]{scroll-margin-top:calc(var(--top) + 12px)}
 .btn-wa:hover{background:var(--wa-d)}
 .btn-light{background:#fff;color:var(--navy)}
 .btn-line{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.btn-form{background:var(--navy);color:#fff;box-shadow:0 10px 24px rgba(14,42,71,.22)}
+.btn-form:hover{background:var(--navy2)}
+.hediye{display:inline-block;font-style:normal;font-weight:700;font-size:.8rem;color:#9a4a00;background:var(--flame-bg);border-radius:999px;padding:1px 8px;line-height:1.5}
+.fiyatlar{list-style:none;margin:0 0 4px;padding:0}
+.fiyatlar li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line);font-weight:600}
+.fiyatlar li:last-child{border-bottom:0}
+.fiyatlar li span{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.fiyatlar b{color:var(--navy);font-size:1.15rem;white-space:nowrap}
+.price .hediye{margin-left:6px}
+.item .nm small.hediye{display:inline-block;margin-top:3px;color:#9a4a00;font-weight:700;font-size:.78rem}
+.item .nm .ad{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:8px}
+.item .fy{color:var(--teal);white-space:nowrap}
+.item .nm{min-width:0;flex:1}
+.item .step{flex:none}
+@media (max-width:480px){.item{padding:10px 12px}.item .nm svg{display:none}}
+.item.vurgu{animation:vurgu 1.6s ease 2}
+@keyframes vurgu{50%{border-color:var(--flame);box-shadow:0 0 0 4px var(--flame-bg)}}
+.toplam{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 12px;font-weight:700}
+.toplam b{font-size:1.3rem;color:var(--navy)}
+.toplam small{display:block;font-weight:500;color:var(--muted);font-size:.8rem}
 .btn-line:hover{border-color:var(--navy2)}
 @media(max-width:560px){.hero .cta .btn{flex:1 1 100%}}
 .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:26px 0 0;padding:0;list-style:none;color:#c3dbea;font-size:.95rem}
@@ -644,18 +684,19 @@ fieldset{min-inline-size:0}
       <article class="card prod">
         <div class="ph"><div class="ic w"><svg aria-hidden="true"><use href="#p-water"/></svg></div><div><h3>Damacana su</h3><span class="tag w">Nil Madran · Damla · Ceysu</span></div></div>
         <!-- uret:fiyat-damacana -->
-<p class="price muted">19 L · Güncel fiyat için WhatsApp'tan yazın</p>
+<ul class="fiyatlar"><li><span>Nil Madran</span><b>180 ₺</b></li><li><span>Damla <em class="hediye">+ 1 L Fanta hediye</em></span><b>200 ₺</b></li><li><span>Ceysu</span><b>160 ₺</b></li></ul>
+<p class="price muted">19 L · kapıda nakit veya kart</p>
 <!-- /uret:fiyat-damacana -->
         <p class="pd">Eve ve işyerine teslim. Boş damacanayı teslimatta alırız. <a href="damacana-su/">Damacana su siparişi</a></p>
-        <a class="btn btn-wa btn-s" href="https://wa.me/905432190745?text=Merhaba%2C%20damacana%20su%20sipari%C5%9F%20etmek%20istiyorum.%20(siteden)" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Damacana iste</a>
+        <a class="btn btn-form btn-s" href="#siparis" data-sec="damacana"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Damacana seç</a>
       </article>
       <article class="card prod">
         <div class="ph"><div class="ic g"><svg aria-hidden="true"><use href="#p-gas"/></svg></div><div><h3>Tüp gaz</h3><span class="tag g">İpragaz</span></div></div>
         <!-- uret:fiyat-tup -->
-<p class="price muted">12 kg · Güncel fiyat için WhatsApp'tan yazın</p>
+<p class="price"><b>1.900 ₺</b> <span>12 kg</span> <em class="hediye">+ 6'lı Beypazarı soda hediye</em></p>
 <!-- /uret:fiyat-tup -->
         <p class="pd">Mutfak tüpü eve teslim. Boş tüpü teslimatta alırız. <a href="tup-gaz/">Tüp gaz ve güvenlik</a></p>
-        <a class="btn btn-wa btn-s" href="https://wa.me/905432190745?text=Merhaba%2C%20t%C3%BCp%20gaz%20sipari%C5%9F%20etmek%20istiyorum.%20(siteden)" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Tüp iste</a>
+        <a class="btn btn-form btn-s" href="#siparis" data-sec="tup"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Tüp iste</a>
       </article>
       <article class="card prod">
         <div class="ph"><div class="ic m"><svg aria-hidden="true"><use href="#p-basket"/></svg></div><div><h3>Pet su ve market</h3><span class="tag m">Paketle gelir</span></div></div>
@@ -663,7 +704,7 @@ fieldset{min-inline-size:0}
 <p class="price muted">Güncel fiyat için WhatsApp'tan yazın</p>
 <!-- /uret:fiyat-pet -->
         <p class="pd">Pet su ve market alışverişi. Listenizi yazın, hazırlayıp getirelim. <a href="market-paket/">Market paket servisi</a></p>
-        <a class="btn btn-wa btn-s" href="https://wa.me/905432190745?text=Merhaba%2C%20market%20sipari%C5%9Fi%20vermek%20istiyorum%3A%20(siteden)" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Liste gönder</a>
+        <a class="btn btn-form btn-s" href="#siparis" data-sec="market"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Liste yaz</a>
       </article>
     </div>
     <ul class="perks">
@@ -699,16 +740,18 @@ fieldset{min-inline-size:0}
       <div class="card">
         <fieldset class="items">
           <legend>Ne istersiniz?</legend>
-          <div class="item" data-k="damacana Nil Madran"><span class="nm"><svg aria-hidden="true"><use href="#p-water"/></svg><span>Damacana su<small>Bozdağ Nil Madran · 19 L</small></span></span>
-            <span class="step"><button type="button" data-d="-1" aria-label="Nil Madran damacana azalt">−</button><output aria-live="polite" aria-label="Nil Madran damacana adedi">0</output><button type="button" data-d="1" aria-label="Nil Madran damacana artır">+</button></span></div>
-          <div class="item" data-k="damacana Damla"><span class="nm"><svg aria-hidden="true"><use href="#p-water"/></svg><span>Damacana su<small>Damla · 19 L · <b style="color:var(--accent,#e8590c)">+1 L Fanta hediye</b></small></span></span>
-            <span class="step"><button type="button" data-d="-1" aria-label="Damla damacana azalt">−</button><output aria-live="polite" aria-label="Damla damacana adedi">0</output><button type="button" data-d="1" aria-label="Damla damacana artır">+</button></span></div>
-          <div class="item" data-k="damacana Ceysu"><span class="nm"><svg aria-hidden="true"><use href="#p-water"/></svg><span>Damacana su<small>Ceysu · 19 L · uygun fiyatlı</small></span></span>
-            <span class="step"><button type="button" data-d="-1" aria-label="Ceysu damacana azalt">−</button><output aria-live="polite" aria-label="Ceysu damacana adedi">0</output><button type="button" data-d="1" aria-label="Ceysu damacana artır">+</button></span></div>
-          <div class="item" data-k="tüp"><span class="nm"><svg aria-hidden="true"><use href="#p-gas"/></svg><span>Tüp gaz<small>İpragaz</small></span></span>
-            <span class="step"><button type="button" data-d="-1" aria-label="Tüp azalt">−</button><output aria-live="polite" aria-label="Tüp adedi">0</output><button type="button" data-d="1" aria-label="Tüp artır">+</button></span></div>
-          <div class="item" data-k="pet su (koli)"><span class="nm"><svg aria-hidden="true"><use href="#p-pet"/></svg><span>Pet su<small>koli</small></span></span>
+<!-- uret:form-urunler -->
+          <div class="item" data-k="damacana su Nil Madran" data-f="180" data-u="damacana"><span class="nm"><svg aria-hidden="true"><use href="#p-water"/></svg><span><span class="ad">Nil Madran <b class="fy">180 ₺</b></span><small>Damacana su · 19 L</small></span></span>
+            <span class="step"><button type="button" data-d="-1" aria-label="Nil Madran azalt">−</button><output aria-live="polite" aria-label="Nil Madran adedi">0</output><button type="button" data-d="1" aria-label="Nil Madran artır">+</button></span></div>
+          <div class="item" data-k="damacana su Damla" data-f="200" data-u="damacana"><span class="nm"><svg aria-hidden="true"><use href="#p-water"/></svg><span><span class="ad">Damla <b class="fy">200 ₺</b></span><small>Damacana su · 19 L</small><small class="hediye">+ 1 L Fanta hediye</small></span></span>
+            <span class="step"><button type="button" data-d="-1" aria-label="Damla azalt">−</button><output aria-live="polite" aria-label="Damla adedi">0</output><button type="button" data-d="1" aria-label="Damla artır">+</button></span></div>
+          <div class="item" data-k="damacana su Ceysu" data-f="160" data-u="damacana"><span class="nm"><svg aria-hidden="true"><use href="#p-water"/></svg><span><span class="ad">Ceysu <b class="fy">160 ₺</b></span><small>Damacana su · 19 L</small></span></span>
+            <span class="step"><button type="button" data-d="-1" aria-label="Ceysu azalt">−</button><output aria-live="polite" aria-label="Ceysu adedi">0</output><button type="button" data-d="1" aria-label="Ceysu artır">+</button></span></div>
+          <div class="item" data-k="tüp gaz İpragaz" data-f="1900" data-u="tup"><span class="nm"><svg aria-hidden="true"><use href="#p-gas"/></svg><span><span class="ad">İpragaz <b class="fy">1.900 ₺</b></span><small>Tüp gaz · 12 kg</small><small class="hediye">+ 6'lı Beypazarı soda hediye</small></span></span>
+            <span class="step"><button type="button" data-d="-1" aria-label="İpragaz azalt">−</button><output aria-live="polite" aria-label="İpragaz adedi">0</output><button type="button" data-d="1" aria-label="İpragaz artır">+</button></span></div>
+          <div class="item" data-k="pet su (koli)" data-u="pet"><span class="nm"><svg aria-hidden="true"><use href="#p-pet"/></svg><span><span class="ad">Pet su</span><small>koli</small></span></span>
             <span class="step"><button type="button" data-d="-1" aria-label="Pet su azalt">−</button><output aria-live="polite" aria-label="Pet su adedi">0</output><button type="button" data-d="1" aria-label="Pet su artır">+</button></span></div>
+<!-- /uret:form-urunler -->
         </fieldset>
         <div class="field">
           <label for="mkt">Market ürünleri <span style="font-weight:500;color:var(--muted)">(isteğe bağlı)</span></label>
@@ -752,6 +795,7 @@ fieldset{min-inline-size:0}
       <aside class="card summary" aria-labelledby="h-ozet">
         <h3 id="h-ozet">Mesaj önizlemesi</h3>
         <div class="preview" id="preview"></div>
+        <div class="toplam" id="toplam" hidden><span>Tahmini tutar<small id="toplamNot"></small></span><b id="toplamTl"></b></div>
         <a class="btn btn-wa" id="send" href="https://wa.me/905432190745" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp'ta aç</a>
         <p class="note">Teslimat her gün 10:00–20:00 arasıdır. Damacana su veya tüp içermeyen siparişlerde 60 ₺ hizmet bedeli alınır. Mesajı göndermeden önce WhatsApp'ta düzenleyebilirsiniz.</p>
       </aside>
@@ -907,6 +951,23 @@ fieldset{min-inline-size:0}
       });
     });
   });
+  function fmtTL(n){ return n.toLocaleString('tr-TR')+' ₺'; }
+  // Ürün kartlarındaki düğmeler: formu aç, ilgili satırları göster
+  document.querySelectorAll('[data-sec]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      var s=a.getAttribute('data-sec'), ob=document.getElementById('orderbox'); if(ob) ob.open=true;
+      var hedef=null;
+      if(s==='market'){ hedef=document.getElementById('mkt'); }
+      else {
+        var sat=[].filter.call(items,function(it){return it.getAttribute('data-u')===s;});
+        hedef=sat[0];
+        if(s==='tup' && sat.length===1){ var k=sat[0].getAttribute('data-k'); if(!q[k]) sat[0].querySelector('[data-d="1"]').click(); }
+        sat.forEach(function(it){ it.classList.remove('vurgu'); void it.offsetWidth; it.classList.add('vurgu'); });
+      }
+      if(hedef){ hedef.scrollIntoView({behavior:'smooth',block:'center'}); if(s==='market') setTimeout(function(){hedef.focus({preventScroll:true});},400); }
+    });
+  });
   function zoneMsg(){
     var o=mah.options[mah.selectedIndex], z=o&&o.getAttribute('data-z');
     zone.className='zone';
@@ -916,11 +977,23 @@ fieldset{min-inline-size:0}
     else{zone.className='zone ok';zone.textContent=mah.value+' teslimat bölgemizde.';}
   }
   function build(){
-    var lines=['Merhaba, sipariş vermek istiyorum. (siteden)',''], any=false;
-    Object.keys(q).forEach(function(k){ if(q[k]>0){ any=true; lines.push('• '+q[k]+' '+k); } });
+    var lines=['Merhaba, sipariş vermek istiyorum. (siteden)',''], any=false, tutar=0, belirsiz=false, suTup=false;
+    items.forEach(function(it){
+      var k=it.getAttribute('data-k'), f=+it.getAttribute('data-f')||0, u=it.getAttribute('data-u');
+      if(q[k]>0){ any=true; lines.push('• '+q[k]+' '+k+(f?' ('+fmtTL(q[k]*f)+')':''));
+        if(f) tutar+=q[k]*f; else belirsiz=true;
+        if(u==='damacana'||u==='tup') suTup=true; }
+    });
     var mk=document.getElementById('mkt').value.trim();
-    if(mk){ any=true; lines.push('• Market: '+mk.replace(/\n+/g,', ')); }
+    if(mk){ any=true; belirsiz=true; lines.push('• Market: '+mk.replace(/\n+/g,', ')); }
     if(!any) lines.push('• (ürün seçilmedi)');
+    var bedel=(any&&!suTup)?60:0, tb=document.getElementById('toplam');
+    if(tb){
+      tb.hidden=!(tutar||bedel);
+      document.getElementById('toplamTl').textContent=fmtTL(tutar+bedel)+(belirsiz?' +':'');
+      document.getElementById('toplamNot').textContent=[bedel?'60 ₺ hizmet bedeli dahil':'', belirsiz?'pet su / market ürünleri ayrıca':''].filter(Boolean).join(' · ')||'kapıda nakit veya kart';
+    }
+    if(tutar||bedel){ lines.push(''); lines.push('Tahmini tutar: '+fmtTL(tutar+bedel)+(bedel?' (hizmet bedeli dahil)':'')+(belirsiz?' + pet su/market':'')); }
     lines.push('');
     lines.push('Mahalle: '+(mah.value||'—'));
     lines.push('Adres: '+(adr.value.trim()||'—'));

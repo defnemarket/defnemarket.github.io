@@ -127,6 +127,26 @@ section[id]{scroll-margin-top:calc(var(--top) + 12px)}
 .btn-wa:hover{background:var(--wa-d)}
 .btn-light{background:#fff;color:var(--navy)}
 .btn-line{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.btn-form{background:var(--navy);color:#fff;box-shadow:0 10px 24px rgba(14,42,71,.22)}
+.btn-form:hover{background:var(--navy2)}
+.hediye{display:inline-block;font-style:normal;font-weight:700;font-size:.8rem;color:#9a4a00;background:var(--flame-bg);border-radius:999px;padding:1px 8px;line-height:1.5}
+.fiyatlar{list-style:none;margin:0 0 4px;padding:0}
+.fiyatlar li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line);font-weight:600}
+.fiyatlar li:last-child{border-bottom:0}
+.fiyatlar li span{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.fiyatlar b{color:var(--navy);font-size:1.15rem;white-space:nowrap}
+.price .hediye{margin-left:6px}
+.item .nm small.hediye{display:inline-block;margin-top:3px;color:#9a4a00;font-weight:700;font-size:.78rem}
+.item .nm .ad{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:8px}
+.item .fy{color:var(--teal);white-space:nowrap}
+.item .nm{min-width:0;flex:1}
+.item .step{flex:none}
+@media (max-width:480px){.item{padding:10px 12px}.item .nm svg{display:none}}
+.item.vurgu{animation:vurgu 1.6s ease 2}
+@keyframes vurgu{50%{border-color:var(--flame);box-shadow:0 0 0 4px var(--flame-bg)}}
+.toplam{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 12px;font-weight:700}
+.toplam b{font-size:1.3rem;color:var(--navy)}
+.toplam small{display:block;font-weight:500;color:var(--muted);font-size:.8rem}
 .btn-line:hover{border-color:var(--navy2)}
 @media(max-width:560px){.hero .cta .btn{flex:1 1 100%}}
 .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:26px 0 0;padding:0;list-style:none;color:#c3dbea;font-size:.95rem}
@@ -580,6 +600,23 @@ fieldset{min-inline-size:0}
       });
     });
   });
+  function fmtTL(n){ return n.toLocaleString('tr-TR')+' ₺'; }
+  // Ürün kartlarındaki düğmeler: formu aç, ilgili satırları göster
+  document.querySelectorAll('[data-sec]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      var s=a.getAttribute('data-sec'), ob=document.getElementById('orderbox'); if(ob) ob.open=true;
+      var hedef=null;
+      if(s==='market'){ hedef=document.getElementById('mkt'); }
+      else {
+        var sat=[].filter.call(items,function(it){return it.getAttribute('data-u')===s;});
+        hedef=sat[0];
+        if(s==='tup' && sat.length===1){ var k=sat[0].getAttribute('data-k'); if(!q[k]) sat[0].querySelector('[data-d="1"]').click(); }
+        sat.forEach(function(it){ it.classList.remove('vurgu'); void it.offsetWidth; it.classList.add('vurgu'); });
+      }
+      if(hedef){ hedef.scrollIntoView({behavior:'smooth',block:'center'}); if(s==='market') setTimeout(function(){hedef.focus({preventScroll:true});},400); }
+    });
+  });
   function zoneMsg(){
     var o=mah.options[mah.selectedIndex], z=o&&o.getAttribute('data-z');
     zone.className='zone';
@@ -589,11 +626,23 @@ fieldset{min-inline-size:0}
     else{zone.className='zone ok';zone.textContent=mah.value+' teslimat bölgemizde.';}
   }
   function build(){
-    var lines=['Merhaba, sipariş vermek istiyorum. (siteden)',''], any=false;
-    Object.keys(q).forEach(function(k){ if(q[k]>0){ any=true; lines.push('• '+q[k]+' '+k); } });
+    var lines=['Merhaba, sipariş vermek istiyorum. (siteden)',''], any=false, tutar=0, belirsiz=false, suTup=false;
+    items.forEach(function(it){
+      var k=it.getAttribute('data-k'), f=+it.getAttribute('data-f')||0, u=it.getAttribute('data-u');
+      if(q[k]>0){ any=true; lines.push('• '+q[k]+' '+k+(f?' ('+fmtTL(q[k]*f)+')':''));
+        if(f) tutar+=q[k]*f; else belirsiz=true;
+        if(u==='damacana'||u==='tup') suTup=true; }
+    });
     var mk=document.getElementById('mkt').value.trim();
-    if(mk){ any=true; lines.push('• Market: '+mk.replace(/\n+/g,', ')); }
+    if(mk){ any=true; belirsiz=true; lines.push('• Market: '+mk.replace(/\n+/g,', ')); }
     if(!any) lines.push('• (ürün seçilmedi)');
+    var bedel=(any&&!suTup)?60:0, tb=document.getElementById('toplam');
+    if(tb){
+      tb.hidden=!(tutar||bedel);
+      document.getElementById('toplamTl').textContent=fmtTL(tutar+bedel)+(belirsiz?' +':'');
+      document.getElementById('toplamNot').textContent=[bedel?'60 ₺ hizmet bedeli dahil':'', belirsiz?'pet su / market ürünleri ayrıca':''].filter(Boolean).join(' · ')||'kapıda nakit veya kart';
+    }
+    if(tutar||bedel){ lines.push(''); lines.push('Tahmini tutar: '+fmtTL(tutar+bedel)+(bedel?' (hizmet bedeli dahil)':'')+(belirsiz?' + pet su/market':'')); }
     lines.push('');
     lines.push('Mahalle: '+(mah.value||'—'));
     lines.push('Adres: '+(adr.value.trim()||'—'));
