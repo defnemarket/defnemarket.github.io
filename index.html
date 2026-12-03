@@ -19,7 +19,7 @@
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Defne Market Tüp ve Su Bayii">
 <meta property="og:title" content="Damacana su ve tüp gaz siparişi – Konyaaltı Uluç">
-<meta property="og:description" content="Bozdağ Nil Madran damacana su, İpragaz tüp gaz ve mahalle marketi. Teslimat her gün 10:00–20:00. WhatsApp: 0543 219 07 45">
+<meta property="og:description" content="Nil Madran ve Damla damacana su, İpragaz tüp gaz ve mahalle marketi. Teslimat her gün 10:00–20:00. WhatsApp: 0543 219 07 45">
 <!-- Adres veri/isletme.json "site" alanından üretilir (şu an defnemarket.github.io); alan adı alınınca orası değiştirilip uret.js çalıştırılır. -->
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
@@ -143,10 +143,16 @@
         "itemOffered": {
           "@type": "Product",
           "name": "Damacana su 19 L",
-          "brand": {
-            "@type": "Brand",
-            "name": "Bozdağ Nil Madran"
-          }
+          "brand": [
+            {
+              "@type": "Brand",
+              "name": "Bozdağ Nil Madran"
+            },
+            {
+              "@type": "Brand",
+              "name": "Damla"
+            }
+          ]
         }
       },
       {
@@ -575,7 +581,7 @@ fieldset{min-inline-size:0}
       </div>
       <button type="button" class="mesafe" id="mesafe" hidden><svg class="ico" aria-hidden="true" style="width:16px;height:16px"><use href="#i-pin"/></svg><span>Bana ne kadar uzak?</span></button>
       <h1 id="h1">Konyaaltı'nda damacana su ve tüp gaz, <em>bir mesajla kapınızda.</em></h1>
-      <p class="lead"><strong>Defne Market Tüp ve Su Bayii</strong>, Uluç ve çevre mahallelere her gün 10:00–20:00 arası <strong>Bozdağ Nil Madran</strong> damacana su, <strong>İpragaz</strong> tüp gaz, pet su ve market alışverişinizi getirir.</p>
+      <p class="lead"><strong>Defne Market Tüp ve Su Bayii</strong>, Uluç ve çevre mahallelere her gün 10:00–20:00 arası <strong>Bozdağ Nil Madran</strong> ve <strong>Damla</strong> damacana su, <strong>İpragaz</strong> tüp gaz, pet su ve market alışverişinizi getirir.</p>
       <div class="cta">
         <a class="btn btn-wa" id="heroWa" href="https://wa.me/905432190745?text=Merhaba%2C%20sipari%C5%9F%20vermek%20istiyorum.%20(siteden)" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp'tan sipariş ver</a>
         <a class="btn btn-light" href="tel:+905432190745"><svg class="ico" aria-hidden="true"><use href="#i-call"/></svg>Ara: 0543 219 07 45</a>
@@ -631,7 +637,7 @@ fieldset{min-inline-size:0}
     <div class="head"><span class="kicker">Ürünler</span><h2 id="h-urun">Ağır işi bize bırakın</h2></div>
     <div class="grid g3 prods">
       <article class="card prod">
-        <div class="ph"><div class="ic w"><svg aria-hidden="true"><use href="#p-water"/></svg></div><div><h3>Damacana su</h3><span class="tag w">Bozdağ Nil Madran</span></div></div>
+        <div class="ph"><div class="ic w"><svg aria-hidden="true"><use href="#p-water"/></svg></div><div><h3>Damacana su</h3><span class="tag w">Nil Madran · Damla</span></div></div>
         <!-- uret:fiyat-damacana -->
 <p class="price muted">19 L · Güncel fiyat için WhatsApp'tan yazın</p>
 <!-- /uret:fiyat-damacana -->
@@ -688,8 +694,10 @@ fieldset{min-inline-size:0}
       <div class="card">
         <fieldset class="items">
           <legend>Ne istersiniz?</legend>
-          <div class="item" data-k="damacana"><span class="nm"><svg aria-hidden="true"><use href="#p-water"/></svg><span>Damacana su<small>Bozdağ Nil Madran</small></span></span>
-            <span class="step"><button type="button" data-d="-1" aria-label="Damacana azalt">−</button><output aria-live="polite" aria-label="Damacana adedi">0</output><button type="button" data-d="1" aria-label="Damacana artır">+</button></span></div>
+          <div class="item" data-k="damacana Nil Madran"><span class="nm"><svg aria-hidden="true"><use href="#p-water"/></svg><span>Damacana su<small>Bozdağ Nil Madran · 19 L</small></span></span>
+            <span class="step"><button type="button" data-d="-1" aria-label="Nil Madran damacana azalt">−</button><output aria-live="polite" aria-label="Nil Madran damacana adedi">0</output><button type="button" data-d="1" aria-label="Nil Madran damacana artır">+</button></span></div>
+          <div class="item" data-k="damacana Damla"><span class="nm"><svg aria-hidden="true"><use href="#p-water"/></svg><span>Damacana su<small>Damla · 19 L</small></span></span>
+            <span class="step"><button type="button" data-d="-1" aria-label="Damla damacana azalt">−</button><output aria-live="polite" aria-label="Damla damacana adedi">0</output><button type="button" data-d="1" aria-label="Damla damacana artır">+</button></span></div>
           <div class="item" data-k="tüp"><span class="nm"><svg aria-hidden="true"><use href="#p-gas"/></svg><span>Tüp gaz<small>İpragaz</small></span></span>
             <span class="step"><button type="button" data-d="-1" aria-label="Tüp azalt">−</button><output aria-live="polite" aria-label="Tüp adedi">0</output><button type="button" data-d="1" aria-label="Tüp artır">+</button></span></div>
           <div class="item" data-k="pet su (koli)"><span class="nm"><svg aria-hidden="true"><use href="#p-pet"/></svg><span>Pet su<small>koli</small></span></span>
@@ -778,7 +786,7 @@ fieldset{min-inline-size:0}
     <details><summary>Siparişim ne zaman gelir?</summary><p>Siparişinizi sıraya alıp teslimat saatleri (her gün 10:00–20:00) içinde getiriyoruz. Yoğunluğa göre tahmini saati WhatsApp'tan yazıyoruz.</p></details>
     <details><summary>Teslimat ve mağaza saatleri nedir?</summary><p>Teslimat her gün 10:00–20:00 arasındadır. Mağazamız her gün 08:00–20:00 açıktır; 7/24 açık değildir.</p></details>
     <details><summary>Hangi mahallelere teslimat yapıyorsunuz?</summary><p>Konyaaltı'nda Uluç, Hurma, Liman, Gürsu, Altınkum, Arapsuyu, Uncalı, Pınarbaşı, Siteler, Öğretmenevleri, Toros ve Mollayusuf. Akkuyu, Kuşkavağı, Duraliler ve Çakırlar'ın yakın kesimleri için konumunuzu gönderin. Sarısu teslimat bölgemiz dışındadır.</p></details>
-    <details><summary>Hangi damacana suyu ve tüpü getiriyorsunuz?</summary><p>Damacanada Bozdağ Nil Madran su, tüpte İpragaz getiriyoruz.</p></details>
+    <details><summary>Hangi damacana suyu ve tüpü getiriyorsunuz?</summary><p>Damacanada Bozdağ Nil Madran ve Damla, tüpte İpragaz getiriyoruz. Siparişte hangi suyu istediğinizi yazmanız yeterli.</p></details>
     <details><summary>Boşları alıyor musunuz, ödeme nasıl?</summary><p>Boş damacanayı ve boş tüpü teslimat sırasında alıyoruz. Ödemeyi kapıda nakit veya kartla yapabilirsiniz.</p></details>
     <details><summary>Teslimat için ücret var mı?</summary><p>Damacana su veya tüp içermeyen siparişlerde 60 ₺ hizmet bedeli alınır. Siparişinizde damacana su ya da tüp varsa hizmet bedeli yoktur.</p></details>
     <details><summary>İşyerine düzenli teslimat yapıyor musunuz?</summary><p>Evet. Ofis, kafe, kuaför gibi işyerleri için WhatsApp'tan yazın; haftalık ya da aylık düzenli bir plan çıkaralım.</p></details>
