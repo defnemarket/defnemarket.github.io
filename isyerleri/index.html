@@ -686,10 +686,11 @@ fieldset{min-inline-size:0}
 </script>
 <script>addEventListener('load',function(){var k=document.querySelector('.art[data-3b]');if(!k||!k.offsetParent||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var go=function(){import('./js/sahne.min.js').catch(function(){})};('requestIdleCallback' in window)?requestIdleCallback(go,{timeout:2500}):setTimeout(go,1200)});</script>
 <script>
-/* Google etiketi GTM-WSSW7G3D (Google Ads 07.12.2026): yalnızca ziyaretçi bantta "Kabul" derse yüklenir.
-   Tercih localStorage "cerez" = "evet" | "hayir". Ara/WhatsApp tıklamaları dataLayer olayı: tel_tikla, whatsapp_tikla. */
+/* Google etiketi (Google Ads AW-18591739018; GTM-WSSW7G3D kapsayıcısı da yüklenir) — yalnızca ziyaretçi bantta "Kabul" derse.
+   Tercih localStorage "cerez" = "evet" | "hayir". Ara/WhatsApp tıklamaları Ads dönüşümü olarak gönderilir
+   ("Site - Ara tıklaması" / "Site - WhatsApp tıklaması"); ayrıca dataLayer olayı: tel_tikla, whatsapp_tikla. */
 (function(){
-  var ID='GTM-WSSW7G3D', K='cerez', yuklendi=false, bantEl=null;
+  var ID='GTM-WSSW7G3D', AW='AW-18591739018', DON={tel:AW+'/p9tmCN7egMcdEIrZnaFF',wa:AW+'/lhd3COHegMcdEIrZnaFF'}, K='cerez', yuklendi=false, bantEl=null;
   function oku(){try{return localStorage.getItem(K)}catch(e){return null}}
   function yaz(v){try{localStorage.setItem(K,v)}catch(e){}}
   window.dataLayer=window.dataLayer||[];
@@ -698,6 +699,8 @@ fieldset{min-inline-size:0}
     if(yuklendi)return; yuklendi=true;
     gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'denied',analytics_storage:'granted'});
     gtag('js',new Date());
+    gtag('config',AW);
+    var g=document.createElement('script'); g.async=true; g.src='https://www.googletagmanager.com/gtag/js?id='+AW; document.head.appendChild(g);
     var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtm.js?id='+ID; document.head.appendChild(s);
   }
   function bant(){
@@ -716,8 +719,8 @@ fieldset{min-inline-size:0}
     if(t.closest('[data-cerez-ayar]')){ bant(); return; }
     var a=t.closest('a[href]'); if(!a||!yuklendi)return;
     var h=a.getAttribute('href')||'';
-    if(h.indexOf('tel:')===0) dataLayer.push({event:'tel_tikla'});
-    else if(h.indexOf('https://wa.me/')===0||h.indexOf('https://api.whatsapp.com/')===0) dataLayer.push({event:'whatsapp_tikla'});
+    if(h.indexOf('tel:')===0){ dataLayer.push({event:'tel_tikla'}); gtag('event','conversion',{send_to:DON.tel}); }
+    else if(h.indexOf('https://wa.me/')===0||h.indexOf('https://api.whatsapp.com/')===0){ dataLayer.push({event:'whatsapp_tikla'}); gtag('event','conversion',{send_to:DON.wa}); }
   },true);
   var t=oku(); if(t==='evet') yukle(); else if(t!=='hayir') bant();
 })();
