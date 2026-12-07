@@ -270,6 +270,12 @@ details p{margin:0 0 18px;color:var(--muted)}
 footer{background:var(--navy);color:#a9c9de;padding:36px 0 40px;font-size:.92rem}
 footer .row{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-start}
 footer a{color:#e1eef7}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:#e1eef7;text-decoration:underline;cursor:pointer}
+.cerez{position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;max-width:640px;margin:0 auto;background:#fff;color:#0e2a47;border-radius:16px;box-shadow:0 10px 40px rgba(0,20,50,.3);padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;font-size:.9rem;line-height:1.45}
+.cerez p{margin:0;flex:1 1 260px}
+.cerez a{color:#0e6e8c}
+.cerez div{display:flex;gap:8px}
+.cerez button{min-height:44px;padding:0 20px;border-radius:999px;border:2px solid #0e2a47;background:#fff;color:#0e2a47;font:inherit;font-weight:700;cursor:pointer}
 footer .kvkk{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);font-size:.85rem;line-height:1.55;color:#8fb2c9;max-width:900px}
 @media(max-width:760px){footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}}
 
@@ -525,13 +531,13 @@ fieldset{min-inline-size:0}
 <footer>
   <div class="wrap">
     <nav class="fnav" aria-label="Site haritası">
-      <a href="../">Ana sayfa</a><a href="../damacana-su/">Damacana su</a><a href="../tup-gaz/">Tüp gaz</a><a href="../market-paket/">Market alışverişi</a><a href="../teslimat-bolgesi/" aria-current="page">Teslimat bölgesi</a><a href="../isyerleri/">İşyerleri</a><a href="../kvkk/">Kişisel veriler</a>
+      <a href="../">Ana sayfa</a><a href="../damacana-su/">Damacana su</a><a href="../tup-gaz/">Tüp gaz</a><a href="../market-paket/">Market alışverişi</a><a href="../teslimat-bolgesi/" aria-current="page">Teslimat bölgesi</a><a href="../isyerleri/">İşyerleri</a><a href="../kvkk/">Kişisel veriler</a><button type="button" class="linkbtn" data-cerez-ayar>Çerez tercihi</button>
     </nav>
     <div class="row">
       <div><strong style="color:#fff">Defne Market Tüp ve Su Bayii</strong> · Uluç Mahallesi 24. Cadde, Güneykent Sitesi 109/C, 07070 Konyaaltı/Antalya · <a href="tel:+905432190745">0543 219 07 45</a> · <a href="tel:+902422285466">(0242) 228 54 66</a></div>
       <div>© <span id="yil">2026</span></div>
     </div>
-    <details class="kvkk"><summary>Kişisel veriler hakkında kısa bilgi</summary><p>Bu site çerez kullanmaz ve ziyaretçi bilgisi toplamaz; sipariş formu yalnızca tarayıcınızda bir WhatsApp mesajı hazırlar, yazdıklarınızı ve paylaşmayı seçtiğiniz konumu kaydetmez. Sipariş için WhatsApp veya telefonla ilettiğiniz ad, telefon ve adres bilgileri yalnızca siparişinizin teslimi ve sizinle iletişim için kullanılır; yasal zorunluluklar dışında başkalarıyla paylaşılmaz. Ayrıntılar ve başvuru yolu için <a href="../kvkk/">aydınlatma metni</a>. Sitenin barındırma hizmeti, teknik zorunluluk gereği erişim kayıtlarını (IP adresi gibi) tutabilir.</p></details>
+    <details class="kvkk"><summary>Kişisel veriler hakkında kısa bilgi</summary><p>Bu site siz izin vermedikçe çerez kullanmaz; izin verirseniz yalnızca Google reklamlarının sonucunu ölçmek için Google etiketi yüklenir (<button type="button" class="linkbtn" data-cerez-ayar>Çerez tercihi</button>). Sipariş formu yalnızca tarayıcınızda bir WhatsApp mesajı hazırlar, yazdıklarınızı ve paylaşmayı seçtiğiniz konumu kaydetmez. Sipariş için WhatsApp veya telefonla ilettiğiniz ad, telefon ve adres bilgileri yalnızca siparişinizin teslimi ve sizinle iletişim için kullanılır; yasal zorunluluklar dışında başkalarıyla paylaşılmaz. Ayrıntılar ve başvuru yolu için <a href="../kvkk/">aydınlatma metni</a>. Sitenin barındırma hizmeti, teknik zorunluluk gereği erişim kayıtlarını (IP adresi gibi) tutabilir.</p></details>
   </div>
 </footer>
 
@@ -690,5 +696,42 @@ fieldset{min-inline-size:0}
 })();
 </script>
 <script>addEventListener('load',function(){var k=document.querySelector('.art[data-3b]');if(!k||!k.offsetParent||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var go=function(){import('./js/sahne.min.js').catch(function(){})};('requestIdleCallback' in window)?requestIdleCallback(go,{timeout:2500}):setTimeout(go,1200)});</script>
+<script>
+/* Google etiketi GTM-WSSW7G3D (Google Ads 07.12.2026): yalnızca ziyaretçi bantta "Kabul" derse yüklenir.
+   Tercih localStorage "cerez" = "evet" | "hayir". Ara/WhatsApp tıklamaları dataLayer olayı: tel_tikla, whatsapp_tikla. */
+(function(){
+  var ID='GTM-WSSW7G3D', K='cerez', yuklendi=false, bantEl=null;
+  function oku(){try{return localStorage.getItem(K)}catch(e){return null}}
+  function yaz(v){try{localStorage.setItem(K,v)}catch(e){}}
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  function yukle(){
+    if(yuklendi)return; yuklendi=true;
+    gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'denied',analytics_storage:'granted'});
+    gtag('js',new Date());
+    var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtm.js?id='+ID; document.head.appendChild(s);
+  }
+  function bant(){
+    if(bantEl)return;
+    bantEl=document.createElement('div'); bantEl.className='cerez'; bantEl.setAttribute('role','region'); bantEl.setAttribute('aria-label','Çerez tercihi');
+    bantEl.innerHTML='<p>Google reklamlarımızın işe yarayıp yaramadığını ölçmek için Google çerezi kullanmak istiyoruz. Sipariş için gerekli değildir. <a href=\"/kvkk/\">Ayrıntı</a></p><div><button type="button" data-c="evet">Kabul</button><button type="button" data-c="hayir">Hayır</button></div>';
+    bantEl.addEventListener('click',function(e){
+      var v=e.target.getAttribute&&e.target.getAttribute('data-c'); if(!v)return;
+      var onceYuklu=yuklendi; yaz(v); bantEl.remove(); bantEl=null;
+      if(v==='evet') yukle(); else if(onceYuklu) location.reload();
+    });
+    document.body.appendChild(bantEl);
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target.closest?e.target:null; if(!t)return;
+    if(t.closest('[data-cerez-ayar]')){ bant(); return; }
+    var a=t.closest('a[href]'); if(!a||!yuklendi)return;
+    var h=a.getAttribute('href')||'';
+    if(h.indexOf('tel:')===0) dataLayer.push({event:'tel_tikla'});
+    else if(h.indexOf('https://wa.me/')===0||h.indexOf('https://api.whatsapp.com/')===0) dataLayer.push({event:'whatsapp_tikla'});
+  },true);
+  var t=oku(); if(t==='evet') yukle(); else if(t!=='hayir') bant();
+})();
+</script>
 </body>
 </html>
