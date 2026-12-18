@@ -28,209 +28,337 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ConvenienceStore",
-  "@id": "https://defnemarket.github.io/#isletme",
-  "url": "https://defnemarket.github.io/",
-  "logo": "https://defnemarket.github.io/logo-512.png",
-  "name": "Defne Market Tüp ve Su Bayii",
-  "alternateName": [
-    "Defne Market",
-    "Defne Tekel Market ve Tüp Su Bayii"
-  ],
-  "description": "Konyaaltı Uluç'ta mahalle marketi ve su–tüp bayii: damacana su, pet su ve tüp gaz satışı ve eve teslimatı.",
-  "telephone": "+90-543-219-07-45",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Uluç Mahallesi 24. Cadde, Güneykent Sitesi 109/C",
-    "addressLocality": "Konyaaltı",
-    "addressRegion": "Antalya",
-    "postalCode": "07070",
-    "addressCountry": "TR"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 36.8774458,
-    "longitude": 30.6259362
-  },
-  "hasMap": "https://maps.google.com/?cid=1213288332245963622",
-  "openingHoursSpecification": [
+  "@graph": [
     {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday"
-      ],
-      "opens": "08:00",
-      "closes": "20:00"
-    }
-  ],
-  "contactPoint": [
-    {
-      "@type": "ContactPoint",
-      "telephone": "+90-543-219-07-45",
-      "contactType": "customer service",
-      "name": "Sipariş hattı (telefon ve WhatsApp)",
-      "availableLanguage": "Turkish",
-      "url": "https://wa.me/905432190745"
-    },
-    {
-      "@type": "ContactPoint",
-      "telephone": "+90-242-228-54-66",
-      "contactType": "customer service",
-      "name": "Sabit hat (mağaza)",
-      "availableLanguage": "Turkish"
-    }
-  ],
-  "paymentAccepted": "Nakit, Kredi kartı, Banka kartı",
-  "currenciesAccepted": "TRY",
-  "areaServed": [
-    {
-      "@type": "Place",
-      "name": "Uluç, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Hurma, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Liman, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Gürsu, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Altınkum, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Arapsuyu, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Uncalı, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Pınarbaşı, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Siteler, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Öğretmenevleri, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Toros, Konyaaltı, Antalya"
-    },
-    {
-      "@type": "Place",
-      "name": "Mollayusuf, Konyaaltı, Antalya"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/profile.php?id=61596940053592"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Eve teslim ürünler",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Product",
-          "name": "Damla damacana su 19 l",
-          "brand": {
-            "@type": "Brand",
-            "name": "Damla"
-          }
-        },
-        "price": "200",
-        "priceCurrency": "TRY"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Product",
-          "name": "Nil Madran damacana su 19 l",
-          "brand": {
-            "@type": "Brand",
-            "name": "Bozdağ Nil Madran"
-          }
-        },
-        "price": "180",
-        "priceCurrency": "TRY"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Product",
-          "name": "Ceysu damacana su 19 l",
-          "brand": {
-            "@type": "Brand",
-            "name": "Ceysu"
-          }
-        },
-        "price": "170",
-        "priceCurrency": "TRY"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Product",
-          "name": "İpragaz vanalı tüp 12 kg",
-          "brand": {
-            "@type": "Brand",
-            "name": "İpragaz"
-          }
-        },
-        "price": "1800",
-        "priceCurrency": "TRY"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Product",
-          "name": "İpragaz şişman tüp 12 kg",
-          "brand": {
-            "@type": "Brand",
-            "name": "İpragaz"
-          }
-        },
-        "price": "1800",
-        "priceCurrency": "TRY"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Product",
-          "name": "İpragaz piknik tüpü 2 kg",
-          "brand": {
-            "@type": "Brand",
-            "name": "İpragaz"
-          }
-        },
-        "price": "420",
-        "priceCurrency": "TRY"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Product",
-          "name": "Pet su"
-        }
+      "@type": "WebSite",
+      "@id": "https://defnemarket.github.io/#site",
+      "url": "https://defnemarket.github.io/",
+      "name": "Defne Market Tüp ve Su Bayii",
+      "inLanguage": "tr-TR",
+      "publisher": {
+        "@id": "https://defnemarket.github.io/#isletme"
       }
-    ]
-  }
+    },
+    {
+      "@type": "ConvenienceStore",
+      "@id": "https://defnemarket.github.io/#isletme",
+      "url": "https://defnemarket.github.io/",
+      "logo": "https://defnemarket.github.io/logo-512.png",
+      "image": [
+        "https://defnemarket.github.io/og.jpg",
+        "https://defnemarket.github.io/img/cephe-960x504.jpg",
+        "https://defnemarket.github.io/img/damacana-tabela-960x720.jpg"
+      ],
+      "name": "Defne Market Tüp ve Su Bayii",
+      "alternateName": [
+        "Defne Market",
+        "Defne Tekel Market ve Tüp Su Bayii"
+      ],
+      "description": "Konyaaltı Uluç'ta mahalle marketi ve su–tüp bayii: Damla, Bozdağ Nil Madran ve Ceysu damacana su, İpragaz tüp gaz, pet su ve market alışverişi satışı ve eve teslimatı. Mağaza Pazartesi–Cumartesi 08:00–20:00, teslimat 10:00–20:00; pazar günü kapalı.",
+      "priceRange": "170–1800 TRY",
+      "telephone": "+90-543-219-07-45",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Uluç Mahallesi 24. Cadde, Güneykent Sitesi 109/C",
+        "addressLocality": "Konyaaltı",
+        "addressRegion": "Antalya",
+        "postalCode": "07070",
+        "addressCountry": "TR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 36.8774458,
+        "longitude": 30.6259362
+      },
+      "hasMap": "https://maps.google.com/?cid=1213288332245963622",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "00:00",
+          "closes": "00:00"
+        }
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+90-543-219-07-45",
+          "contactType": "customer service",
+          "name": "Sipariş hattı (telefon ve WhatsApp)",
+          "availableLanguage": "Turkish",
+          "url": "https://wa.me/905432190745"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+90-242-228-54-66",
+          "contactType": "customer service",
+          "name": "Sabit hat (mağaza)",
+          "availableLanguage": "Turkish"
+        }
+      ],
+      "paymentAccepted": "Nakit, Kredi kartı, Banka kartı",
+      "currenciesAccepted": "TRY",
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Uluç, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Hurma, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Liman, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Gürsu, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Altınkum, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Arapsuyu, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Uncalı, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Pınarbaşı, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Siteler, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Öğretmenevleri, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Toros, Konyaaltı, Antalya"
+        },
+        {
+          "@type": "Place",
+          "name": "Mollayusuf, Konyaaltı, Antalya"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61596940053592",
+        "https://maps.google.com/?cid=1213288332245963622"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Eve teslim ürünler",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Damla damacana su 19 L",
+              "brand": {
+                "@type": "Brand",
+                "name": "Damla"
+              }
+            },
+            "price": "200",
+            "priceCurrency": "TRY",
+            "url": "https://defnemarket.github.io/damacana-su/"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Nil Madran damacana su 19 L",
+              "brand": {
+                "@type": "Brand",
+                "name": "Bozdağ Nil Madran"
+              }
+            },
+            "price": "180",
+            "priceCurrency": "TRY",
+            "url": "https://defnemarket.github.io/damacana-su/"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Ceysu damacana su 19 L",
+              "brand": {
+                "@type": "Brand",
+                "name": "Ceysu"
+              }
+            },
+            "price": "170",
+            "priceCurrency": "TRY",
+            "url": "https://defnemarket.github.io/damacana-su/"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "İpragaz vanalı tüp 12 kg",
+              "brand": {
+                "@type": "Brand",
+                "name": "İpragaz"
+              }
+            },
+            "price": "1800",
+            "priceCurrency": "TRY",
+            "url": "https://defnemarket.github.io/tup-gaz/"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "İpragaz şişman tüp 12 kg",
+              "brand": {
+                "@type": "Brand",
+                "name": "İpragaz"
+              }
+            },
+            "price": "1800",
+            "priceCurrency": "TRY",
+            "url": "https://defnemarket.github.io/tup-gaz/"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "İpragaz piknik tüpü 2 kg",
+              "brand": {
+                "@type": "Brand",
+                "name": "İpragaz"
+              }
+            },
+            "price": "420",
+            "priceCurrency": "TRY",
+            "url": "https://defnemarket.github.io/tup-gaz/"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Pet su"
+            },
+            "url": "https://defnemarket.github.io/market-paket/"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Konyaaltı'nda en yakın su bayii ve tüpçü nerede?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Defne Market Tüp ve Su Bayii, Uluç Mahallesi 24. Cadde, Güneykent Sitesi 109/C'dedir. Damacana su ve tüpü Uluç ve çevresindeki 12 mahalleye getiriyoruz; dükkândan gelip kendiniz de alabilirsiniz. Teslimat bölgesi"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Damacana su ve tüp fiyatları ne kadar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "19 L damacana su: Ceysu 170 ₺, Nil Madran 180 ₺, Damla 200 ₺. İpragaz tüp: vanalı tüp 12 kg 1.800 ₺, şişman tüp 12 kg 1.800 ₺, piknik tüpü 2 kg 420 ₺. Fiyatlara kapıya teslim dahildir (14.12.2026 itibarıyla). Güncel liste: damacana su ve tüp gaz sayfaları."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nasıl sipariş verebilirim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WhatsApp'tan 0543 219 07 45 numarasına ürünü ve adresinizi yazın ya da aynı numarayı arayın. Sipariş formu mesajı sizin için hazırlar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Siparişim ne zaman gelir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Siparişinizi sıraya alıp teslimat saatleri (Pazartesi–Cumartesi 10:00–20:00) içinde getiriyoruz. Yoğunluğa göre tahmini saati WhatsApp'tan yazıyoruz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Teslimat ve mağaza saatleri nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Teslimat Pazartesi–Cumartesi 10:00–20:00 arasındadır. Mağazamız Pazartesi–Cumartesi 08:00–20:00 açıktır; 7/24 açık değildir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pazar günü açık mısınız?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Pazar günü mağazamız kapalıdır ve teslimat yapılmaz. Mağaza Pazartesi–Cumartesi 08:00–20:00, teslimat 10:00–20:00 arasındadır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi mahallelere teslimat yapıyorsunuz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Konyaaltı'nda Uluç, Hurma, Liman, Gürsu, Altınkum, Arapsuyu, Uncalı, Pınarbaşı, Siteler, Öğretmenevleri, Toros ve Mollayusuf. Akkuyu, Kuşkavağı, Duraliler ve Çakırlar'ın yakın kesimleri için konumunuzu gönderin. Sarısu teslimat bölgemiz dışındadır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ceysu, Nil Madran veya Damla damacana nereden alınır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Üç markayı da Uluç'taki dükkânımızda satıyor ve eve getiriyoruz: Damla, Bozdağ Nil Madran ve Ceysu 19 L damacana; tüpte İpragaz. Siparişte hangi suyu istediğinizi yazmanız yeterli. Damla damacananın yanında 1 L Fanta Portakal hediye (stoklarla sınırlı)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Boşları alıyor musunuz, ödeme nasıl?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Boş damacanayı ve boş tüpü teslimat sırasında alıyoruz. Ödemeyi kapıda nakit veya kartla yapabilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Teslimat için ücret var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Damacana su veya tüp içermeyen siparişlerde 60 ₺ hizmet bedeli alınır. Siparişinizde damacana su ya da tüp varsa hizmet bedeli yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İşyerine düzenli teslimat yapıyor musunuz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Ofis, kafe, kuaför gibi işyerleri için WhatsApp'tan yazın; haftalık ya da aylık düzenli bir plan çıkaralım."
+          }
+        }
+      ],
+      "@id": "https://defnemarket.github.io/#sss"
+    }
+  ]
 }
 </script>
 <!-- /uret:jsonld -->
@@ -567,6 +695,14 @@ footer details.kvkk p{color:#8fb2c9;font-size:.85rem}
 .puan b{font-size:1.6rem;color:var(--navy)}
 .yildiz{color:#f5a623;letter-spacing:2px;font-size:1.2rem}
 .chips.big li{font-size:1rem;padding:10px 16px}
+.ozet{background:#eef8f7;border-left:4px solid var(--teal,#14a19c);border-radius:10px;padding:12px 14px;margin:0 0 18px}
+.tablo{overflow-x:auto;margin:0 0 16px;-webkit-overflow-scrolling:touch}
+.tablo table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:.97rem}
+.tablo caption{text-align:left;font-size:.88rem;color:var(--muted);padding:0 2px 8px}
+.tablo th,.tablo td{padding:10px 12px;border-bottom:1px solid #e3eaf0;text-align:left;vertical-align:top}
+.tablo thead th{background:var(--navy);color:#fff;font-weight:700}
+.tablo tbody tr:last-child th,.tablo tbody tr:last-child td{border-bottom:0}
+.tablo td:nth-child(2):not(.metin){font-weight:800;white-space:nowrap;color:var(--navy)}
 .prose .loyal{display:flex;gap:14px;align-items:flex-start;margin:6px 0 14px}
 .endcta{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 .endcta b{display:block;color:var(--navy);font-size:1.1rem}
@@ -907,11 +1043,16 @@ fieldset{min-inline-size:0}
       <h2 id="h-sss">Uluç'un tüp ve su bayii, mahalle marketi</h2>
       <p>Defne Market Tüp ve Su Bayii (önceki adıyla Defne Tekel Market ve Tüp Su Bayii), Konyaaltı Uluç'ta Güneykent Sitesi 109/C'dedir. Tek şubemiz buradadır; Antalya'da benzer adla çalışan başka işletmelerle bağlantımız yoktur.</p>
     </div>
+    <details><summary>Konyaaltı'nda en yakın su bayii ve tüpçü nerede?</summary><p>Defne Market Tüp ve Su Bayii, Uluç Mahallesi 24. Cadde, Güneykent Sitesi 109/C'dedir. Damacana su ve tüpü Uluç ve çevresindeki 12 mahalleye getiriyoruz; dükkândan gelip kendiniz de alabilirsiniz. <a href="teslimat-bolgesi/">Teslimat bölgesi</a></p></details>
+<!-- uret:sss-fiyat -->
+    <details><summary>Damacana su ve tüp fiyatları ne kadar?</summary><p>19 L damacana su: Ceysu 170 ₺, Nil Madran 180 ₺, Damla 200 ₺. İpragaz tüp: vanalı tüp 12 kg 1.800 ₺, şişman tüp 12 kg 1.800 ₺, piknik tüpü 2 kg 420 ₺. Fiyatlara kapıya teslim dahildir (14.12.2026 itibarıyla). Güncel liste: <a href="damacana-su/">damacana su</a> ve <a href="tup-gaz/">tüp gaz</a> sayfaları.</p></details>
+<!-- /uret:sss-fiyat -->
     <details><summary>Nasıl sipariş verebilirim?</summary><p>WhatsApp'tan 0543 219 07 45 numarasına ürünü ve adresinizi yazın ya da aynı numarayı arayın. Sipariş formu mesajı sizin için hazırlar.</p></details>
     <details><summary>Siparişim ne zaman gelir?</summary><p>Siparişinizi sıraya alıp teslimat saatleri (Pazartesi–Cumartesi 10:00–20:00) içinde getiriyoruz. Yoğunluğa göre tahmini saati WhatsApp'tan yazıyoruz.</p></details>
     <details><summary>Teslimat ve mağaza saatleri nedir?</summary><p>Teslimat Pazartesi–Cumartesi 10:00–20:00 arasındadır. Mağazamız Pazartesi–Cumartesi 08:00–20:00 açıktır; 7/24 açık değildir.</p></details>
+    <details><summary>Pazar günü açık mısınız?</summary><p>Hayır. Pazar günü mağazamız kapalıdır ve teslimat yapılmaz. Mağaza Pazartesi–Cumartesi 08:00–20:00, teslimat 10:00–20:00 arasındadır.</p></details>
     <details><summary>Hangi mahallelere teslimat yapıyorsunuz?</summary><p>Konyaaltı'nda Uluç, Hurma, Liman, Gürsu, Altınkum, Arapsuyu, Uncalı, Pınarbaşı, Siteler, Öğretmenevleri, Toros ve Mollayusuf. Akkuyu, Kuşkavağı, Duraliler ve Çakırlar'ın yakın kesimleri için konumunuzu gönderin. Sarısu teslimat bölgemiz dışındadır.</p></details>
-    <details><summary>Hangi damacana suyu ve tüpü getiriyorsunuz?</summary><p>Damacanada Damla, Bozdağ Nil Madran ve Ceysu; tüpte İpragaz getiriyoruz. Siparişte hangi suyu istediğinizi yazmanız yeterli. Damla damacananın yanında 1 L Fanta Portakal hediye (stoklarla sınırlı).</p></details>
+    <details><summary>Ceysu, Nil Madran veya Damla damacana nereden alınır?</summary><p>Üç markayı da Uluç'taki dükkânımızda satıyor ve eve getiriyoruz: Damla, Bozdağ Nil Madran ve Ceysu 19 L damacana; tüpte İpragaz. Siparişte hangi suyu istediğinizi yazmanız yeterli. Damla damacananın yanında 1 L Fanta Portakal hediye (stoklarla sınırlı).</p></details>
     <details><summary>Boşları alıyor musunuz, ödeme nasıl?</summary><p>Boş damacanayı ve boş tüpü teslimat sırasında alıyoruz. Ödemeyi kapıda nakit veya kartla yapabilirsiniz.</p></details>
     <details><summary>Teslimat için ücret var mı?</summary><p>Damacana su veya tüp içermeyen siparişlerde 60 ₺ hizmet bedeli alınır. Siparişinizde damacana su ya da tüp varsa hizmet bedeli yoktur.</p></details>
     <details><summary>İşyerine düzenli teslimat yapıyor musunuz?</summary><p>Evet. Ofis, kafe, kuaför gibi işyerleri için WhatsApp'tan yazın; haftalık ya da aylık düzenli bir plan çıkaralım.</p></details>

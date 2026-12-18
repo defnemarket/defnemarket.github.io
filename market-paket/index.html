@@ -26,19 +26,67 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Ana sayfa",
-      "item": "https://defnemarket.github.io/"
+      "@type": "WebPage",
+      "@id": "https://defnemarket.github.io/market-paket/",
+      "url": "https://defnemarket.github.io/market-paket/",
+      "name": "Pet Su ve Market Paket Servis Konyaaltı | Defne Market",
+      "description": "Uluç ve çevresine market alışverişi ve pet su paket servisi. Listenizi WhatsApp'tan gönderin, Pazartesi–Cumartesi 10:00–20:00 arası getirelim. Kapıda nakit veya kart.",
+      "inLanguage": "tr-TR",
+      "isPartOf": {
+        "@id": "https://defnemarket.github.io/#site"
+      },
+      "about": {
+        "@id": "https://defnemarket.github.io/#isletme"
+      },
+      "primaryImageOfPage": "https://defnemarket.github.io/img/magaza-ici-960x720.jpg"
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Market alışverişi",
-      "item": "https://defnemarket.github.io/market-paket/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ana sayfa",
+          "item": "https://defnemarket.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Market alışverişi",
+          "item": "https://defnemarket.github.io/market-paket/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Listemdeki her ürün var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mahalle marketiyiz; elimizde olmayan ürün olursa göndermeden önce size yazıp alternatif soruyoruz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Teslimat için ücret var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Damacana su veya tüp içermeyen siparişlerde 60 ₺ hizmet bedeli alınır. Siparişinize damacana su ya da tüp eklerseniz hizmet bedeli alınmaz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi mahallelere getiriyorsunuz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Konyaaltı'nda 12 mahalleye. Ayrıntılar için teslimat bölgesi sayfasına bakın."
+          }
+        }
+      ]
     }
   ]
 }
@@ -377,6 +425,14 @@ footer details.kvkk p{color:#8fb2c9;font-size:.85rem}
 .puan b{font-size:1.6rem;color:var(--navy)}
 .yildiz{color:#f5a623;letter-spacing:2px;font-size:1.2rem}
 .chips.big li{font-size:1rem;padding:10px 16px}
+.ozet{background:#eef8f7;border-left:4px solid var(--teal,#14a19c);border-radius:10px;padding:12px 14px;margin:0 0 18px}
+.tablo{overflow-x:auto;margin:0 0 16px;-webkit-overflow-scrolling:touch}
+.tablo table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:.97rem}
+.tablo caption{text-align:left;font-size:.88rem;color:var(--muted);padding:0 2px 8px}
+.tablo th,.tablo td{padding:10px 12px;border-bottom:1px solid #e3eaf0;text-align:left;vertical-align:top}
+.tablo thead th{background:var(--navy);color:#fff;font-weight:700}
+.tablo tbody tr:last-child th,.tablo tbody tr:last-child td{border-bottom:0}
+.tablo td:nth-child(2):not(.metin){font-weight:800;white-space:nowrap;color:var(--navy)}
 .prose .loyal{display:flex;gap:14px;align-items:flex-start;margin:6px 0 14px}
 .endcta{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 .endcta b{display:block;color:var(--navy);font-size:1.1rem}
