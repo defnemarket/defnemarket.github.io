@@ -55,7 +55,7 @@
         "Defne Tekel Market ve Tüp Su Bayii"
       ],
       "description": "Konyaaltı Uluç'ta mahalle marketi ve su–tüp bayii: Damla, Bozdağ Nil Madran ve Safir damacana su, İpragaz tüp gaz, pet su ve market alışverişi satışı ve eve teslimatı. Mağaza Pazartesi–Cumartesi 08:00–20:00, teslimat 10:00–20:00; pazar günü kapalı.",
-      "priceRange": "160–1800 TRY",
+      "priceRange": "120–1800 TRY",
       "telephone": "+90-543-219-07-45",
       "address": {
         "@type": "PostalAddress",
@@ -622,9 +622,9 @@ footer .kvkk{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,
 
 /* mobil sabit çubuk */
 .dock{position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:none;gap:10px;transition:transform .25s,opacity .25s}
-.dock .btn{flex:1;min-height:54px}
+.dock .btn{flex:1;min-height:54px;min-width:0}
 .dock .btn-wa{flex:1.4}
-.dock .dock-yol{flex:.9;padding-left:12px;padding-right:12px}
+.dock .dock-yol{flex:0 0 auto;padding-left:12px;padding-right:12px}
 .dock .btn-line{box-shadow:var(--shadow)}
 .dock.hide{transform:translateY(140%);opacity:0;pointer-events:none}
 @media(max-width:760px){.dock{display:flex}}
@@ -633,6 +633,7 @@ footer .kvkk{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,
 .price b{color:var(--navy);font-size:1.35rem}
 .price.muted{color:var(--muted);font-size:.93rem}
 .kamp{background:linear-gradient(90deg,#fff1df,#e3f6f5);border-bottom:1px solid var(--line);font-size:.97rem}
+@media(max-width:760px){.kamp~.kamp{display:none}}
 .kamp .wrap{padding-top:12px;padding-bottom:12px}
 .kamp strong{color:var(--navy)}
 .kamp small{color:var(--muted)}
@@ -825,9 +826,9 @@ fieldset{min-inline-size:0}
 
 <main id="ana">
 <!-- uret:kampanya -->
-<aside class="kamp zaman" data-baslangic="2026-12-01" data-bitis="2026-12-31" aria-label="Duyuru"><div class="wrap"><strong>Damacana su ve tüp gaz kapınızda</strong> <span>Uluç ve Güneykent Sitesi'ne Pazartesi–Cumartesi 10:00–20:00 arası damacana su, tüp gaz ve market alışverişi teslimatı. Boşunuzu teslimatta alıyoruz.</span> <small>· 31.12.2026 tarihine kadar</small></div></aside>
-<aside class="kamp zaman" data-baslangic="2026-12-03" data-bitis="" aria-label="Duyuru"><div class="wrap"><strong>Damla damacanaya 1 L Fanta hediye</strong> <span>19 L Damla damacana alana 80 ₺ değerindeki 1 L Fanta Portakal hediye. Stoklarla sınırlı.</span></div></aside>
 <aside class="kamp zaman" data-baslangic="2026-12-22" data-bitis="" aria-label="Duyuru"><div class="wrap"><strong>Gel al: Safir 19 L 120 ₺</strong> <span>Safir damacanayı dükkânımızdan alana 120 ₺; eve teslim 160 ₺. Uluç, Güneykent Sitesi 109/C, Pazartesi–Cumartesi 08:00–20:00.</span></div></aside>
+<aside class="kamp zaman" data-baslangic="2026-12-03" data-bitis="" aria-label="Duyuru"><div class="wrap"><strong>Damla damacanaya 1 L Fanta hediye</strong> <span>19 L Damla damacana alana 80 ₺ değerindeki 1 L Fanta Portakal hediye. Stoklarla sınırlı.</span></div></aside>
+<aside class="kamp zaman" data-baslangic="2026-12-01" data-bitis="2026-12-31" aria-label="Duyuru"><div class="wrap"><strong>Damacana su ve tüp gaz kapınızda</strong> <span>Uluç ve Güneykent Sitesi'ne Pazartesi–Cumartesi 10:00–20:00 arası damacana su, tüp gaz ve market alışverişi teslimatı. Boşunuzu teslimatta alıyoruz.</span></div></aside>
 <!-- /uret:kampanya -->
 <section class="hero" aria-labelledby="h1">
   <div class="wrap">
@@ -894,7 +895,7 @@ fieldset{min-inline-size:0}
     <div class="head"><span class="kicker">Ürünler</span><h2 id="h-urun">Ağır işi bize bırakın</h2></div>
     <div class="grid g3 prods">
       <article class="card prod">
-        <div class="ph"><div class="ic w"><svg aria-hidden="true"><use href="#p-water"/></svg></div><div><h3>Damacana su</h3><span class="tag w">Damla · Nil Madran · Ceysu</span></div></div>
+        <div class="ph"><div class="ic w"><svg aria-hidden="true"><use href="#p-water"/></svg></div><div><h3>Damacana su</h3><span class="tag w">Damla · Nil Madran · Safir</span></div></div>
         <!-- uret:fiyat-damacana -->
 <ul class="fiyatlar"><li><span>Damla <em class="hediye">+ her damacanaya 1 L Fanta Portakal hediye (stoklarla sınırlı)</em></span><b>200 ₺</b></li><li><span>Nil Madran</span><b>180 ₺</b></li><li><span>Safir</span><b>160 ₺</b></li></ul>
 <p class="price muted">19 L · kapıda nakit veya kart</p>
@@ -1131,14 +1132,16 @@ fieldset{min-inline-size:0}
     var p=new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
     var g=function(t){return +p.filter(function(x){return x.type===t})[0].value};
     var t=g('hour')%24*60+g('minute');
+    var gn=new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Istanbul',weekday:'short'}).format(new Date());
     var yl=document.getElementById('yil'); if(yl) yl.textContent=new Date().getFullYear();
     var du=document.getElementById('durum'), da=document.getElementById('durumAlt'), bd=document.getElementById('badge');
     var sure=function(dk){var s=Math.floor(dk/60),d=dk%60;return ((s?s+' sa ':'')+(d||!s?d+' dk':'')).trim();};
     if(du&&da&&bd){
-      if(t<480){du.textContent='Şu an kapalı';da.textContent='Bugün 08:00’de açılıyoruz · teslimat 10:00’da';}
+      if(gn==='Sun'){du.textContent='Bugün kapalıyız';da.textContent='Pazartesi 08:00’de açılıyoruz · WhatsApp’a mesaj bırakabilirsiniz';}
+      else if(t<480){du.textContent='Şu an kapalı';da.textContent='Bugün 08:00’de açılıyoruz · teslimat 10:00’da';}
       else if(t<600){bd.classList.add('on','yol');du.textContent='Mağaza açık';da.textContent='Teslimat '+sure(600-t)+' sonra başlıyor (10:00)';}
       else if(t<1200){bd.classList.add('on');du.textContent='Şu an açık, teslimat sürüyor';da.textContent=(1200-t<=60)?'Son '+(1200-t)+' dakika: siparişinizi şimdi yazın':'20:00’ye kadar · kapanışa '+sure(1200-t);}
-      else{du.textContent='Şu an kapalı';da.textContent='Yarın 08:00’de açılıyoruz · WhatsApp’a mesaj bırakabilirsiniz';}
+      else{du.textContent='Şu an kapalı';da.textContent=(gn==='Sat'?'Pazartesi':'Yarın')+' 08:00’de açılıyoruz · WhatsApp’a mesaj bırakabilirsiniz';}
     }
   }catch(e){}
 

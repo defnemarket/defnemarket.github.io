@@ -301,9 +301,9 @@ footer .kvkk{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,
 
 /* mobil sabit çubuk */
 .dock{position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:none;gap:10px;transition:transform .25s,opacity .25s}
-.dock .btn{flex:1;min-height:54px}
+.dock .btn{flex:1;min-height:54px;min-width:0}
 .dock .btn-wa{flex:1.4}
-.dock .dock-yol{flex:.9;padding-left:12px;padding-right:12px}
+.dock .dock-yol{flex:0 0 auto;padding-left:12px;padding-right:12px}
 .dock .btn-line{box-shadow:var(--shadow)}
 .dock.hide{transform:translateY(140%);opacity:0;pointer-events:none}
 @media(max-width:760px){.dock{display:flex}}
@@ -312,6 +312,7 @@ footer .kvkk{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,
 .price b{color:var(--navy);font-size:1.35rem}
 .price.muted{color:var(--muted);font-size:.93rem}
 .kamp{background:linear-gradient(90deg,#fff1df,#e3f6f5);border-bottom:1px solid var(--line);font-size:.97rem}
+@media(max-width:760px){.kamp~.kamp{display:none}}
 .kamp .wrap{padding-top:12px;padding-bottom:12px}
 .kamp strong{color:var(--navy)}
 .kamp small{color:var(--muted)}
@@ -580,14 +581,16 @@ fieldset{min-inline-size:0}
     var p=new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
     var g=function(t){return +p.filter(function(x){return x.type===t})[0].value};
     var t=g('hour')%24*60+g('minute');
+    var gn=new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Istanbul',weekday:'short'}).format(new Date());
     var yl=document.getElementById('yil'); if(yl) yl.textContent=new Date().getFullYear();
     var du=document.getElementById('durum'), da=document.getElementById('durumAlt'), bd=document.getElementById('badge');
     var sure=function(dk){var s=Math.floor(dk/60),d=dk%60;return ((s?s+' sa ':'')+(d||!s?d+' dk':'')).trim();};
     if(du&&da&&bd){
-      if(t<480){du.textContent='Şu an kapalı';da.textContent='Bugün 08:00’de açılıyoruz · teslimat 10:00’da';}
+      if(gn==='Sun'){du.textContent='Bugün kapalıyız';da.textContent='Pazartesi 08:00’de açılıyoruz · WhatsApp’a mesaj bırakabilirsiniz';}
+      else if(t<480){du.textContent='Şu an kapalı';da.textContent='Bugün 08:00’de açılıyoruz · teslimat 10:00’da';}
       else if(t<600){bd.classList.add('on','yol');du.textContent='Mağaza açık';da.textContent='Teslimat '+sure(600-t)+' sonra başlıyor (10:00)';}
       else if(t<1200){bd.classList.add('on');du.textContent='Şu an açık, teslimat sürüyor';da.textContent=(1200-t<=60)?'Son '+(1200-t)+' dakika: siparişinizi şimdi yazın':'20:00’ye kadar · kapanışa '+sure(1200-t);}
-      else{du.textContent='Şu an kapalı';da.textContent='Yarın 08:00’de açılıyoruz · WhatsApp’a mesaj bırakabilirsiniz';}
+      else{du.textContent='Şu an kapalı';da.textContent=(gn==='Sat'?'Pazartesi':'Yarın')+' 08:00’de açılıyoruz · WhatsApp’a mesaj bırakabilirsiniz';}
     }
   }catch(e){}
 
